@@ -1,0 +1,21 @@
+echo. > .gitignore
+```
+
+Then open `.gitignore` file in **Notepad** and paste this:
+```
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Build results
+out/
+
+# Environment
+appsettings.Development.json
